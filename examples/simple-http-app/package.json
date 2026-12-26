@@ -13,17 +13,18 @@
   "author": "Micael Levi L. C.",
   "license": "ISC",
   "dependencies": {
-    "@nestjs/common": "^10.3.7",
-    "@nestjs/core": "^10.3.7",
-    "@nestjs/platform-express": "^10.3.7",
-    "@nestjs/platform-fastify": "^10.3.7",
+    "@nestjs/common": "^12.7.6",
+    "@nestjs/core": "^12.7.6",
+    "@nestjs/devtools-integration": "^12.0.0",
+    "@nestjs/platform-express": "^12.7.6",
+    "@nestjs/platform-fastify": "^12.7.6",
     "reflect-metadata": "^0.2.2"
   },
   "devDependencies": {
-    "@nestjs/cli": "^10.3.2",
-    "@nestjs/schematics": "^10.1.1",
-    "@types/node": "^20.12.2",
-    "nestjs-devtools-loader": "file:../../nestjs-devtools-loader-1.1.0.tgz",
-    "typescript": "^5.4.3"
+    "@nestjs/cli": "^12.1.0",
+    "@nestjs/schematics": "^12.1.0",
+    "@types/node": "^26.6.12",
+    "nestjs-devtools-loader": "file:../..",
+    "typescript": "^6.0.3"
   }
 }

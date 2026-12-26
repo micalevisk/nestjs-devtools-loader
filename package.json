@@ -52,16 +52,16 @@
     ]
   },
   "peerDependencies": {
-    "@nestjs/core": "^9.3.x || ^10.x || ^11.x",
+    "@nestjs/core": "^9.3.x || ^10.x || ^11.x || ^12.x",
     "@nestjs/devtools-integration": "*",
     "reflect-metadata": "^0.x"
   },
   "devDependencies": {
-    "@nestjs/core": "^11.2.1",
-    "@nestjs/devtools-integration": "^0.2.1",
-    "@semantic-release/git": "^11.0.1",
-    "@types/node": "^26.2.0",
+    "@nestjs/core": "^12.7.6",
+    "@nestjs/devtools-integration": "^12.0.0",
+    "@semantic-release/git": "^12.0.0",
+    "@types/node": "^26.6.12",
     "reflect-metadata": "^0.2.2",
-    "semantic-release": "^25.0.9"
+    "semantic-release": "^26.0.3"
   }
 }
