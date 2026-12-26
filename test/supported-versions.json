@@ -1,0 +1,22 @@
+{
+  "9": {
+    "nest": "^9.4.3",
+    "devtools": "^0.2.1",
+    "reflect-metadata": "^0.1.14"
+  },
+  "10": {
+    "nest": "^10.4.22",
+    "devtools": "^0.2.1",
+    "reflect-metadata": "^0.2.2"
+  },
+  "11": {
+    "nest": "^11.2.15",
+    "devtools": "^0.2.1",
+    "reflect-metadata": "^0.2.2"
+  },
+  "12": {
+    "nest": "^12.7.6",
+    "devtools": "^12.0.0",
+    "reflect-metadata": "^0.2.2"
+  }
+}

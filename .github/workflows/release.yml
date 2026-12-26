@@ -10,7 +10,11 @@ on:
       - main
 
 jobs:
+  ci:
+    uses: ./.github/workflows/ci.yml
+
   release:
+    needs: ci
     timeout-minutes: 3
     runs-on: ubuntu-latest
     permissions:

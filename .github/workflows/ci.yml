@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+  ## Allow `release.yml` to gate the publish on this workflow
+  workflow_call:
+
+jobs:
+  compat:
+    name: nest v${{ matrix.nest }} / node ${{ matrix.node }}
+    timeout-minutes: 10
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        nest: ['9', '10', '11', '12']
+        node: ['20', '22', '26']
+        ## Nest 9 and 10 still support Node versions that Nest 11+ dropped
+        include:
+          - nest: '9'
+            node: '18'
+          - nest: '10'
+            node: '18'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: node test/compat.mjs ${{ matrix.nest }}

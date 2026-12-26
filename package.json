@@ -5,6 +5,7 @@
   "description": "A helper package to easily enable/disable NestJS Devtools integration!",
   "main": "lib/loader.js",
   "scripts": {
+    "test:compat": "node test/compat.mjs",
     "release:check": "semantic-release --dry-run",
     "release": "semantic-release"
   },
