@@ -1,0 +1,33 @@
+.github/workflows/ci.yml
+  s_efa1a92f4abdc1::t_22c62480bae636 1-33
+test/fixtures/app.cjs
+  s_efa1a92f4abdc1::t_326aab5a6c8704 1-92
+test/supported-versions.json
+  s_efa1a92f4abdc1::t_fcf54e9402ef88 1-22
+test/compat.mjs
+  s_efa1a92f4abdc1::t_0204e458ffb3fb 10,29-31
+  s_efa1a92f4abdc1::t_2058c1ce02204f 1,3-9,11-28,32-154
+  s_efa1a92f4abdc1::t_e2375fb295feae 2
+.github/workflows/release.yml
+  s_efa1a92f4abdc1::t_6921006c498115 13-15,17
+package.json
+  s_efa1a92f4abdc1::t_aa0d2bd20463c6 8
+README.md
+  s_efa1a92f4abdc1::t_24f58ec072274b 5,25-40,77-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "edcc566b11fbf40fe8a78c1f41e9be1853c3ff55",
+  "prompts": {},
+  "sessions": {
+    "s_efa1a92f4abdc1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1046da58-5001-4294-ad9a-b0b8b64ada38",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Micael Levi Lima Cavalcante <micalevisk@gmail.com>"
+    }
+  }
+}
